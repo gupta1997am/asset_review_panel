@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Home
+{% endblock %}
+
+{% block content %}
+
+<h1>Welcome to Asset Review System</h1>
+
+<p>
+    Upload CSV files, review asset metadata and validate rows using AJAX.
+</p>
+
+<p>
+    <a href="{% url 'upload' %}"> Upload Asset Manifest </a>
+</p>
+
+{% endblock %}
